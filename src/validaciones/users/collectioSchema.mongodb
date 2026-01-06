@@ -1,0 +1,29 @@
+use("cenesturstore")
+
+db.createCollection("users", {
+    validator:{
+        $jsonSchema:{
+            bsonType: "object",
+            properties:{
+                name: {
+                    bsonType: "string"
+                },
+                lastname:{
+                    bsonType: "string"
+                },
+                age:{
+                    bsonType: "int",
+                    minimum: 18,
+                    maximum: 45
+                },
+                role: {
+                    enum: ["custumer", "admin", "teacher"]
+                },
+                isSingle: {
+                    bsonType: "bool"
+                }
+
+            }
+        }
+    }
+})

@@ -1,0 +1,63 @@
+use("academico")
+
+post = [
+    {
+  "cod_curso": "BD101",
+  "nombre_curso": "Base de Datos I",
+  "fecha_inicio": "2024-01-15",
+  "fecha_fin": "2024-03-15",
+  "dni_profesor": "0900000001",
+  "alumnos": [
+    { "dni": "0101", "nombre": "Juan", "apellido": "Pérez", "nota": 8.5 },
+    { "dni": "0102", "nombre": "María", "apellido": "López", "nota": 9.2 },
+    { "dni": "0103", "nombre": "Carlos", "apellido": "Vera", "nota": 7.8 },
+    { "dni": "0104", "nombre": "Ana", "apellido": "Torres", "nota": 8.9 },
+    { "dni": "0105", "nombre": "Luis", "apellido": "Mendoza", "nota": 6.5 },
+    { "dni": "0106", "nombre": "Sofía", "apellido": "Ríos", "nota": 9.0 },
+    { "dni": "0107", "nombre": "Pedro", "apellido": "Cruz", "nota": 7.0 },
+    { "dni": "0108", "nombre": "Daniela", "apellido": "Paz", "nota": 8.3 },
+    { "dni": "0109", "nombre": "Jorge", "apellido": "León", "nota": 6.9 },
+    { "dni": "0110", "nombre": "Lucía", "apellido": "Gómez", "nota": 9.5 }
+  ]
+},
+{
+  "cod_curso": "PRG201",
+  "nombre_curso": "Programación II",
+  "fecha_inicio": "2024-01-20",
+  "fecha_fin": "2024-03-20",
+  "dni_profesor": "0900000002",
+  "alumnos": [
+    { "dni": "0201", "nombre": "Andrés", "apellido": "Ruiz", "nota": 8.1 },
+    { "dni": "0202", "nombre": "Paola", "apellido": "Morales", "nota": 9.0 },
+    { "dni": "0203", "nombre": "Miguel", "apellido": "Cedeño", "nota": 7.4 },
+    { "dni": "0204", "nombre": "Camila", "apellido": "Ortiz", "nota": 8.8 },
+    { "dni": "0205", "nombre": "Fernando", "apellido": "Bravo", "nota": 6.7 },
+    { "dni": "0206", "nombre": "Valeria", "apellido": "Navas", "nota": 9.3 },
+    { "dni": "0207", "nombre": "Diego", "apellido": "Salas", "nota": 7.9 },
+    { "dni": "0208", "nombre": "Natalia", "apellido": "Acosta", "nota": 8.6 },
+    { "dni": "0209", "nombre": "Kevin", "apellido": "Ponce", "nota": 6.8 },
+    { "dni": "0210", "nombre": "Elena", "apellido": "Mora", "nota": 9.1 }
+  ]
+},
+{
+  "cod_curso": "PRG201",
+  "nombre_curso": "Programación II",
+  "fecha_inicio": "2024-01-20",
+  "fecha_fin": "2024-03-20",
+  "dni_profesor": "0900000002",
+  "alumnos": [
+    { "dni": "0201", "nombre": "Andrés", "apellido": "Ruiz", "nota": 8.1 },
+    { "dni": "0202", "nombre": "Paola", "apellido": "Morales", "nota": 9.0 },
+    { "dni": "0203", "nombre": "Miguel", "apellido": "Cedeño", "nota": 7.4 },
+    { "dni": "0204", "nombre": "Camila", "apellido": "Ortiz", "nota": 8.8 },
+    { "dni": "0205", "nombre": "Fernando", "apellido": "Bravo", "nota": 6.7 },
+    { "dni": "0206", "nombre": "Valeria", "apellido": "Navas", "nota": 9.3 },
+    { "dni": "0207", "nombre": "Diego", "apellido": "Salas", "nota": 7.9 },
+    { "dni": "0208", "nombre": "Natalia", "apellido": "Acosta", "nota": 8.6 },
+    { "dni": "0209", "nombre": "Kevin", "apellido": "Ponce", "nota": 6.8 },
+    { "dni": "0210", "nombre": "Elena", "apellido": "Mora", "nota": 9.1 }
+  ]
+}
+]
+
+db.alumnos.insertMany(post, )

@@ -1,0 +1,19 @@
+use("academico")
+db.alumnos.updateOne(
+    {
+        "_id": ObjectId('693c5998328e2d1a04db2d82')
+    },
+    
+    {
+        $push:{
+            alumnos:  {
+                "dni": "1721",
+                "nombre": "Juan",
+                "apellido1": "Pérez",
+                "apellido2": "Gómez",
+                "nota": 8.75
+                }
+        }
+
+    }
+)

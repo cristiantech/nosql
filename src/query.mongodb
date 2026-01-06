@@ -1,0 +1,2 @@
+use("academico")
+db.alumnos.find()
