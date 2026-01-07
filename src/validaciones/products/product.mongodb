@@ -1,0 +1,10 @@
+use("cenesturstore")
+
+post = {
+    "name": "azucar",
+    "price": 5000,
+    "size": ["32 pulgadas", "27 pulgadas"],
+   
+}
+
+db.products.insertOne(post)
