@@ -1,9 +1,10 @@
 use("cenesturstore")
 
 post = {
-    "name": 1234,
+    "name": "Cristian",
     "lastname": "munoz",
-    "age": 1
+    "age": 19,
+    "password": "abc9fdssd",
 }
 
 db.users.insertOne(post)
